@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarmarWebArt | Technology Education</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--index.css-->
+    <link rel="stylesheet" href="CSS/index.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+  
+</head>
+<body>
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Marmar<span>WebArt</span></a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">
+                            <i class="fas fa-home"></i>
+                            <span>Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">
+                            <i class="fas fa-info-circle"></i>
+                            <span>About</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">
+                            <i class="fas fa-book"></i>
+                            <span>Courses</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#class-demo">
+                            <i class="fas fa-play-circle"></i>
+                            <span>Class Demo</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#register">
+                            <i class="fas fa-user-plus"></i>
+                            <span>Register</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HOME SECTION ========== -->
+    <section id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Learn Technology with <span>MarmarWebArt</span></h1>
+                <p class="hero-subtitle">Professional training in Windows, Office, Coding, and more. Choose between recorded offline courses or live online sessions.</p>
+                
+                <div class="hero-btns">
+                    <a href="#courses" class="btn-gold">
+                        <i class="fas fa-book-open"></i>
+                        View Courses
+                    </a>
+                    <a href="#register" class="btn-dark">
+                        <i class="fas fa-calendar-alt"></i>
+                        Register Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About MarmarWebArt</h2>
+                <p>Transforming beginners into technology professionals through practical, hands-on education</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="about-text">
+                            <h3>Welcome to Our Learning Community</h3>
+                            <p>MarmarWebArt is dedicated to providing high-quality technology education for individuals at all skill levels. Our mission is to make technology accessible and understandable for everyone.</p>
+                            <p>We believe that practical skills combined with theoretical knowledge create the most effective learning experience. Whether you're starting from scratch or looking to upgrade your skills, we have the perfect learning path for you.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="about-features">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-laptop-code"></i>
+                                </div>
+                                <div>
+                                    <h5>Practical Training</h5>
+                                    <p>Hands-on exercises, real-world projects, and interactive learning sessions</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-chalkboard-teacher"></i>
+                                </div>
+                                <div>
+                                    <h5>Expert Instructors</h5>
+                                    <p>Learn from industry professionals with years of practical experience</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-certificate"></i>
+                                </div>
+                                <div>
+                                    <h5>Certification</h5>
+                                    <p>Receive industry-recognized certificates upon course completion</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-headset"></i>
+                                </div>
+                                <div>
+                                    <h5>Continuous Support</h5>
+                                    <p>Get help and guidance even after completing the course</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== COURSES SECTION ========== -->
+    <section id="courses">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Courses</h2>
+                <p>Choose between recorded offline courses or interactive live online sessions</p>
+            </div>
+            
+            <div class="course-tabs">
+                <button class="tab-btn active" data-tab="offline">
+                    <i class="fas fa-video"></i>
+                    Offline Courses
+                </button>
+                <button class="tab-btn" data-tab="online">
+                    <i class="fas fa-desktop"></i>
+                    Online Live Sessions
+                </button>
+            </div>
+            
+            <!-- OFFLINE COURSES -->
+            <div class="tab-content active" id="offline-tab">
+                <div class="row g-4">
+                    <!-- Windows Course -->
+                    <div class="col-md-4">
+                        <div class="course-card">
+                            <div class="course-header">
+                                <div class="course-icon">
+                                    <i class="fab fa-windows"></i>
+                                </div>
+                                <h4 class="course-title">Windows Basics</h4>
+                                <p class="course-type">Offline Course</p>
+                            </div>
+                            <div class="course-body">
+                                <p>Master Windows operating system from beginner to advanced level.</p>
+                                <ul class="course-features">
+                                    <li>Complete system navigation</li>
+                                    <li>File and folder management</li>
+                                    <li>Security and privacy settings</li>
+                                    <li>System maintenance</li>
+                                    <li>Troubleshooting basics</li>
+                                </ul>
+                                <div class="course-price">
+                                    $50
+                                    <span>One-time payment</span>
+                                </div>
+                                <button class="btn-gold w-100 enroll-btn" data-course="Windows Basics (Offline)">
+                                    <i class="fas fa-shopping-cart"></i>
+                                    Enroll Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Office Course -->
+                    <div class="col-md-4">
+                        <div class="course-card">
+                            <div class="course-header">
+                                <div class="course-icon">
+                                    <i class="fas fa-file-excel"></i>
+                                </div>
+                                <h4 class="course-title">MS Office Complete</h4>
+                                <p class="course-type">Offline Course</p>
+                            </div>
+                            <div class="course-body">
+                                <p>Become proficient in Microsoft Office Suite for professional use.</p>
+                                <ul class="course-features">
+                                    <li>Word: Document creation</li>
+                                    <li>Excel: Formulas & analysis</li>
+                                    <li>PowerPoint: Presentations</li>
+                                    <li>Outlook: Email management</li>
+                                    <li>Practical projects</li>
+                                </ul>
+                                <div class="course-price">
+                                    $70
+                                    <span>One-time payment</span>
+                                </div>
+                                <button class="btn-gold w-100 enroll-btn" data-course="MS Office Complete (Offline)">
+                                    <i class="fas fa-shopping-cart"></i>
+                                    Enroll Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Frontend Course -->
+                    <div class="col-md-4">
+                        <div class="course-card">
+                            <div class="course-header">
+                                <div class="course-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <h4 class="course-title">Frontend Coding</h4>
+                                <p class="course-type">Offline Course</p>
+                            </div>
+                            <div class="course-body">
+                                <p>Learn HTML, CSS, and JavaScript to build beautiful websites.</p>
+                                <ul class="course-features">
+                                    <li>HTML5 & CSS3 fundamentals</li>
+                                    <li>Responsive web design</li>
+                                    <li>JavaScript basics</li>
+                                    <li>Bootstrap framework</li>
+                                    <li>Portfolio project</li>
+                                </ul>
+                                <div class="course-price">
+                                    $90
+                                    <span>One-time payment</span>
+                                </div>
+                                <button class="btn-gold w-100 enroll-btn" data-course="Frontend Coding (Offline)">
+                                    <i class="fas fa-shopping-cart"></i>
+                                    Enroll Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- ONLINE COURSES -->
+            <div class="tab-content" id="online-tab">
+                <div class="row g-4">
+                    <!-- Windows Online -->
+                    <div class="col-md-4">
+                        <div class="course-card">
+                            <div class="course-header">
+                                <div class="course-icon">
+                                    <i class="fab fa-windows"></i>
+                                </div>
+                                <h4 class="course-title">Windows Basics</h4>
+                                <p class="course-type">Online Live Sessions</p>
+                            </div>
+                            <div class="course-body">
+                                <p>Interactive live training via Google Meet with expert instructor.</p>
+                                <ul class="course-features">
+                                    <li>Real-time Q&A sessions</li>
+                                    <li>Live demonstrations</li>
+                                    <li>Interactive exercises</li>
+                                    <li>Personalized feedback</li>
+                                    <li>Recorded sessions access</li>
+                                </ul>
+                                <div class="course-price">
+                                    $15
+                                    <span>Per session</span>
+                                </div>
+                                <button class="btn-gold w-100 enroll-btn" data-course="Windows Basics (Online)">
+                                    <i class="fas fa-calendar-check"></i>
+                                    Book Session
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Office Online -->
+                    <div class="col-md-4">
+                        <div class="course-card">
+                            <div class="course-header">
+                                <div class="course-icon">
+                                    <i class="fas fa-file-excel"></i>
+                                </div>
+                                <h4 class="course-title">MS Office Complete</h4>
+                                <p class="course-type">Online Live Sessions</p>
+                            </div>
+                            <div class="course-body">
+                                <p>Live Office training with hands-on practice and guidance.</p>
+                                <ul class="course-features">
+                                    <li>Live screen sharing</li>
+                                    <li>Practice files provided</li>
+                                    <li>Real-time problem solving</li>
+                                    <li>Certificate of completion</li>
+                                    <li>Flexible scheduling</li>
+                                </ul>
+                                <div class="course-price">
+                                    $20
+                                    <span>Per session</span>
+                                </div>
+                                <button class="btn-gold w-100 enroll-btn" data-course="MS Office Complete (Online)">
+                                    <i class="fas fa-calendar-check"></i>
+                                    Book Session
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Frontend Online -->
+                    <div class="col-md-4">
+                        <div class="course-card">
+                            <div class="course-header">
+                                <div class="course-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <h4 class="course-title">Frontend Coding</h4>
+                                <p class="course-type">Online Live Sessions</p>
+                            </div>
+                            <div class="course-body">
+                                <p>Live coding sessions with pair programming and code reviews.</p>
+                                <ul class="course-features">
+                                    <li>Live coding demonstrations</li>
+                                    <li>Code reviews & feedback</li>
+                                    <li>Project-based learning</li>
+                                    <li>Git & GitHub basics</li>
+                                    <li>Deployment guidance</li>
+                                </ul>
+                                <div class="course-price">
+                                    $25
+                                    <span>Per session</span>
+                                </div>
+                                <button class="btn-gold w-100 enroll-btn" data-course="Frontend Coding (Online)">
+                                    <i class="fas fa-calendar-check"></i>
+                                    Book Session
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CLASS DEMO SECTION ========== -->
+    <section id="class-demo">
+        <div class="container">
+            <div class="section-title">
+                <h2>Online Class Experience</h2>
+                <p>See how our live online classes work in practice</p>
+            </div>
+            
+            <div class="demo-slider">
+                <button class="slider-btn prev">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="slider-track" id="sliderTrack">
+                    <!-- Slide 1 -->
+                    <div class="slide">
+                        <div class="slide-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h3 class="slide-title">Schedule Planning</h3>
+                        <p class="slide-desc">
+                            Before each session, we coordinate schedules and send you meeting invites via Google Calendar. 
+                            You'll receive all necessary materials and preparation guidelines in advance.
+                        </p>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="slide">
+                        <div class="slide-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3 class="slide-title">Live Session Start</h3>
+                        <p class="slide-desc">
+                            Join our Google Meet session with HD video and audio quality. 
+                            We start with a brief introduction and overview of the session's goals.
+                        </p>
+                    </div>
+                    
+                    <!-- Slide 3 -->
+                    <div class="slide">
+                        <div class="slide-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <h3 class="slide-title">Interactive Teaching</h3>
+                        <p class="slide-desc">
+                            Our instructors use screen sharing, digital whiteboard, and live coding to demonstrate concepts. 
+                            You can ask questions in real-time through chat or voice.
+                        </p>
+                    </div>
+                    
+                    <!-- Slide 4 -->
+                    <div class="slide">
+                        <div class="slide-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h3 class="slide-title">Hands-On Practice</h3>
+                        <p class="slide-desc">
+                            You'll practice immediately with guided exercises. The instructor provides 
+                            instant feedback and helps troubleshoot any issues you encounter.
+                        </p>
+                    </div>
+                    
+                    <!-- Slide 5 -->
+                    <div class="slide">
+                        <div class="slide-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <h3 class="slide-title">Assignment & Follow-up</h3>
+                        <p class="slide-desc">
+                            After each session, you receive assignments to reinforce learning. 
+                            Recorded sessions are available for review, and continuous support is provided.
+                        </p>
+                    </div>
+                </div>
+                
+                <button class="slider-btn next">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="slider-nav" id="sliderNav">
+                <div class="slider-dot active"></div>
+                <div class="slider-dot"></div>
+                <div class="slider-dot"></div>
+                <div class="slider-dot"></div>
+                <div class="slider-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== REGISTER SECTION ========== -->
+    <section id="register">
+        <div class="container">
+            <div class="section-title">
+                <h2>Register Now</h2>
+                <p>Start your learning journey with MarmarWebArt</p>
+            </div>
+            
+            <div class="register-form">
+                <form id="registrationForm">
+                    <div class="row mb-4">
+                        <div class="col-md-6 mb-3">
+                            <label for="name" class="form-label fw-bold">Full Name *</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="email" class="form-label fw-bold">Email Address *</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="row mb-4">
+                        <div class="col-md-6 mb-3">
+                            <label for="phone" class="form-label fw-bold">Phone Number *</label>
+                            <input type="tel" class="form-control" id="phone" name="phone" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="course" class="form-label fw-bold">Course Interest *</label>
+                            <select class="form-select" id="course" name="course" required>
+                                <option value="">Select a course</option>
+                                <optgroup label="Offline Courses">
+                                    <option value="Windows Basics (Offline)">Windows Basics - $50</option>
+                                    <option value="MS Office Complete (Offline)">MS Office Complete - $70</option>
+                                    <option value="Frontend Coding (Offline)">Frontend Coding - $90</option>
+                                </optgroup>
+                                <optgroup label="Online Live Sessions">
+                                    <option value="Windows Basics (Online)">Windows Basics - $15/session</option>
+                                    <option value="MS Office Complete (Online)">MS Office Complete - $20/session</option>
+                                    <option value="Frontend Coding (Online)">Frontend Coding - $25/session</option>
+                                </optgroup>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <label for="message" class="form-label fw-bold">Additional Information</label>
+                        <textarea class="form-control" id="message" name="message" rows="4" 
+                                  placeholder="Tell us about your experience level, learning goals, preferred schedule, or any questions..."></textarea>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <label class="form-label fw-bold">Preferred Learning Method</label>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="method" id="offlineMethod" value="offline">
+                            <label class="form-check-label" for="offlineMethod">
+                                Offline Recorded Course (Self-paced)
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="method" id="onlineMethod" value="online">
+                            <label class="form-check-label" for="onlineMethod">
+                                Online Live Sessions (Interactive)
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn-dark btn-lg w-100 py-3">
+                        <i class="fas fa-paper-plane me-2"></i>
+                        Submit Registration
+                    </button>
+                </form>
+            </div>
+            
+            <div class="contact-info">
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h6 class="mb-0">Email Us</h6>
+                        <p class="mb-0">info@marmarwebart.com</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <h6 class="mb-0">Call Us</h6>
+                        <p class="mb-0">+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div>
+                        <h6 class="mb-0">WhatsApp</h6>
+                        <p class="mb-0">+1 (555) 123-4567</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-5 mb-lg-0">
+                    <div class="footer-logo">Marmar<span>WebArt</span></div>
+                    <p class="mb-4">Professional technology education platform offering both offline recorded courses and live online sessions.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-5 mb-lg-0">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#courses">Our Courses</a></li>
+                        <li><a href="#class-demo">Class Demo</a></li>
+                        <li><a href="#register">Register</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4">
+                    <h5>Contact Info</h5>
+                    <ul>
+                        <li><i class="fas fa-envelope me-2"></i> info@marmarwebart.com</li>
+                        <li><i class="fas fa-phone me-2"></i> +1 (555) 123-4567</li>
+                        <li><i class="fab fa-whatsapp me-2"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-map-marker-alt me-2"></i> Tech Education Center</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2023 MarmarWebArt. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--gold);"></i> for technology education</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <button id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript -->
+    <script>
+        // Initialize when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            // ========== TAB SWITCHING FOR COURSES ==========
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons and contents
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    tabContents.forEach(c => c.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    // Show corresponding content
+                    const tabId = this.getAttribute('data-tab');
+                    document.getElementById(`${tabId}-tab`).classList.add('active');
+                });
+            });
+            
+            // ========== SLIDER FUNCTIONALITY ==========
+            const sliderTrack = document.getElementById('sliderTrack');
+            const slides = document.querySelectorAll('.slide');
+            const dots = document.querySelectorAll('.slider-dot');
+            const prevBtn = document.querySelector('.slider-btn.prev');
+            const nextBtn = document.querySelector('.slider-btn.next');
+            
+            let currentSlide = 0;
+            const totalSlides = slides.length;
+            
+            // Initialize slider
+            updateSlider();
+            
+            // Next button
+            nextBtn.addEventListener('click', function() {
+                currentSlide = (currentSlide + 1) % totalSlides;
+                updateSlider();
+            });
+            
+            // Previous button
+            prevBtn.addEventListener('click', function() {
+                currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+                updateSlider();
+            });
+            
+            // Dot navigation
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', function() {
+                    currentSlide = index;
+                    updateSlider();
+                });
+            });
+            
+            // Auto slide every 5 seconds
+            setInterval(() => {
+                currentSlide = (currentSlide + 1) % totalSlides;
+                updateSlider();
+            }, 5000);
+            
+            function updateSlider() {
+                // Move track
+                sliderTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+                
+                // Update dots
+                dots.forEach((dot, index) => {
+                    dot.classList.toggle('active', index === currentSlide);
+                });
+            }
+            
+            // ========== BACK TO TOP BUTTON ==========
+            const backToTopBtn = document.getElementById('backToTop');
+            
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 300) {
+                    backToTopBtn.classList.add('active');
+                } else {
+                    backToTopBtn.classList.remove('active');
+                }
+            });
+            
+            backToTopBtn.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+            
+            // ========== SMOOTH SCROLLING ==========
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        // Close mobile menu if open
+                        const navbarCollapse = document.querySelector('.navbar-collapse');
+                        if (navbarCollapse.classList.contains('show')) {
+                            new bootstrap.Collapse(navbarCollapse).toggle();
+                        }
+                        
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // ========== ACTIVE NAV LINK ON SCROLL ==========
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            window.addEventListener('scroll', function() {
+                let current = '';
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop - 100;
+                    const sectionHeight = section.clientHeight;
+                    
+                    if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+            
+            // ========== COURSE ENROLLMENT BUTTONS ==========
+            const enrollBtns = document.querySelectorAll('.enroll-btn');
+            const courseSelect = document.getElementById('course');
+            
+            enrollBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const courseName = this.getAttribute('data-course');
+                    
+                    // Scroll to registration form
+                    document.querySelector('#register').scrollIntoView({ 
+                        behavior: 'smooth' 
+                    });
+                    
+                    // Set course in dropdown
+                    for (let i = 0; i < courseSelect.options.length; i++) {
+                        if (courseSelect.options[i].value === courseName) {
+                            courseSelect.selectedIndex = i;
+                            break;
+                        }
+                    }
+                    
+                    // Set learning method based on course type
+                    const methodRadios = document.getElementsByName('method');
+                    if (courseName.includes('(Offline)')) {
+                        methodRadios[0].checked = true;
+                    } else if (courseName.includes('(Online)')) {
+                        methodRadios[1].checked = true;
+                    }
+                });
+            });
+            
+            // ========== FORM SUBMISSION ==========
+            const registrationForm = document.getElementById('registrationForm');
+            
+            registrationForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Get form data
+                const formData = {
+                    name: document.getElementById('name').value,
+                    email: document.getElementById('email').value,
+                    phone: document.getElementById('phone').value,
+                    course: document.getElementById('course').value,
+                    message: document.getElementById('message').value,
+                    method: document.querySelector('input[name="method"]:checked')?.value || 'Not specified'
+                };
+                
+                // Simple validation
+                if (!formData.name || !formData.email || !formData.phone || !formData.course) {
+                    alert('Please fill in all required fields.');
+                    return;
+                }
+                
+                // Here you would normally send data to server
+                // For demo, we'll just show a success message
+                
+                // Show success message
+                alert('Thank you for your registration! We will contact you within 24 hours to confirm your enrollment and provide payment details.');
+                
+                // Reset form
+                registrationForm.reset();
+                
+                // Scroll to top
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+            
+            // ========== NAVBAR SCROLL EFFECT ==========
+            window.addEventListener('scroll', function() {
+                const navbar = document.querySelector('.navbar');
+                if (window.scrollY > 100) {
+                    navbar.style.padding = '0.5rem 0';
+                    navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.15)';
+                } else {
+                    navbar.style.padding = '1rem 0';
+                    navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
